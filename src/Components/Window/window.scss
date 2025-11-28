@@ -1,0 +1,88 @@
+.loader {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	width: 100%;
+	height: 100vh;
+	background-image: linear-gradient(to top left, #e6eaff, #ffffff, rgb(223, 236, 255));
+}
+
+.bar {
+	width: 8px;
+	height: 80px;
+	margin-right: 4px;
+	border-radius: 4px;
+	animation: load 1.5s infinite ease-in-out;
+    opacity: 0;
+}
+
+.loader .bar:nth-of-type(1) {
+    animation-delay: .1s;
+}
+.loader .bar:nth-of-type(2){
+    animation-delay: .2s;
+}
+.loader .bar:nth-of-type(3) {
+    animation-delay: .4s;
+}
+.loader .bar:nth-of-type(4) {
+    animation-delay: .6s;
+}
+.loader .bar:nth-of-type(5) {
+    animation-delay: .1s;
+}
+.loader .bar:nth-of-type(6) {
+    animation-delay: .3s;
+}
+.loader .bar:nth-of-type(7) {
+    animation-delay: .4s;
+}
+.loader .bar:nth-of-type(8) {
+    animation-delay: .5s;
+}
+
+@keyframes load {
+	0% {
+		background-color: rgb(168, 168, 255);
+        transform: scaleY(.1);
+        opacity: 1;
+	}
+
+	50% {
+        background-color: rgb(218, 222, 255);
+        transform: scaleY(1);
+        opacity: 1;
+	}
+
+	100% {
+		background-color: rgb(182, 182, 255);
+        transform: scaleY(.1);
+        opacity: 1;
+	}
+}
+
+// /* HTML: <div class="loader"></div> */
+// .loader {
+//   width: 60px; /* ширина эквалайзера */
+//   height: 60px; /* высота */
+//   display: flex;
+//   justify-content: space-between;
+//   gap: 10px;
+//   align-items: flex-end;
+//   aspect-ratio: .75;
+//   --c: no-repeat linear-gradient(#000 0 0);
+//   background:
+//     var(--c) 0%   50%,
+//     var(--c) 50%  50%,
+//     var(--c) 100% 50%;
+
+//   animation: l7 1s infinite linear alternate;
+// }
+// @keyframes l7 {
+//   0%  {background-size:0% 20%, 20% 50% ,20% 50% ,20% 50% }
+//   20% {background-size: 20% 20% ,20% 50% ,20% 50% }
+//   40% {background-size: 20% 100%,20% 20% ,20% 50% }
+//   60% {background-size: 20% 50% ,20% 100%,20% 20% }
+//   80% {background-size: 20% 50% ,20% 50% ,20% 100%}
+//   100%{background-size: 20% 50% ,20% 50% ,20% 50% }
+// }
